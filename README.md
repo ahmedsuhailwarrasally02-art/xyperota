@@ -79,9 +79,7 @@ Every device gets its own community inside the app — 13+ phone communities plu
 3. Open a pull request — we review kindly and merge fast.
 
 ### 🌟 Contributors
-Thank you to everyone who helps XyperOTA grow — your name will appear here after your first merged PR!
-
-## 💛 Support
+Thank you to everyone who helps XyperOTA grow — your name will appear here after your first merged PR
 
 XyperOTA is built by one student developer. Current goal: **$25 for the Google Play developer account** so the app can reach the Play Store. A **Pro version ($2)** with ad-free experience and premium features is planned after Play launch.
 
@@ -103,7 +101,7 @@ Xiaomi, Redmi and POCO phones running MIUI/HyperOS.
 
 **Where do update data come from?**
 Public firmware/app sources, cross-checked against the built-in codename database.
-
+**Where does the update data come from?**
 ## 🛠️ Build from source
 
 Open the project in Android Studio (Ladybug or newer, JDK 17) and run, or:
